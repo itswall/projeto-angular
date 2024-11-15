@@ -1,40 +1,56 @@
+<body>
   <header>
-    <nav>
-      <a href="#">Home</a>
-    </nav>
+      <nav>
+          <h1 id="sobre">About</h1>
+          <h1 id="menu">Home</h1>
+          <h1 id="search">Search</h1>
+      </nav>
   </header>
 
   <main>
-    <div class="content">
-      <div class="left-panel">
-        <img src="https://m.media-amazon.com/images/I/71yL7HTV5-L._AC_SY679_.jpg" alt="Poster do Shrek" class="movie-poster" />
+      <h2>Filmes</h2>
+
+      <div class="search-filters">
+          <input type="search" placeholder=" pesquisar filmes...">
+          <select>
+              <option value="" disabled selected>gênero</option>
+              <option value="acao">Ação</option>
+              <option value="aventura">Aventura</option>
+              <option value="comedia">Comédia</option>
+          </select>
+          <select>
+              <option value="" disabled selected>Ano de Lançamento</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+          </select>
+          <button>Aplicar Filtros</button>
       </div>
 
-      <div class="right-panel">
-        <h1>SHREK</h1>
-        <div class="tags">
-          <span class="tag">Fantasia</span>
-          <span class="tag">Aventura</span>
-          <span class="tag">Animação</span>
-        </div>
+      <div class="movie-grid">
+          <div class="movie-card">
+              <img src="placeholder-batman.jpg" alt="The Batman">
+              <div class="movie-info"> 
+                  <h3>The BATMAN</h3>
+                  <p>ele é o batman</p>
+              </div>
+          </div>
 
-        <p><strong>Data de Lançamento:</strong> 25/08/2001</p>
-        <p><strong>Avaliação:</strong> 9.9</p>
+          <div class="movie-card">
+              <img src="placeholder-mario.jpg" alt="The Super Mario Bros Movie">
+              <div class="movie-info">
+                  <h3>The Super Mario Bros Movie</h3>
+                  <p>descrição do filme</p>
+              </div>
+          </div>
 
-        <h2>Sinopse</h2>
-        <p>
-          Em um pântano distante vive Shrek (Mike Myers), um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma enxurrada de personagens de contos de fada. Isso porque o malvado lorde Farquaad (John Lithgow) decidiu expulsá-los de seu reino. Para reverter a situação, Shrek terá que resgatar uma linda princesa (Cameron Diaz) das garras de um dragão.
-        </p>
-
-        <h2>Elenco Principal</h2>
-        <ul class="cast">
-          <li><strong>Mike Myers</strong> - Shrek</li>
-          <li><strong>Eddie Murphy</strong> - Burro</li>
-          <li><strong>Cameron Diaz</strong> - Princesa Fiona</li>
-          <li><strong>John Lithgow</strong> - Lorde Farquaad</li>
-          <li><strong>Chris Miller</strong> - Gepeto</li>
-          <li><strong>Cody Cameron</strong> - Pinóquio</li>
-        </ul>
+          <div class="movie-card">
+              <img src="placeholder-freddy.jpg" alt="Five Nights at Freddy's">
+              <div class="movie-info">
+                  <h3>Five Nights at Freddy's</h3>
+                  <p>har har har har har har har har haaar har har har, har har har här.</p>
+              </div>
+          </div>
       </div>
-    </div>
   </main>
+</body>
